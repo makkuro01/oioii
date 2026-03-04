@@ -1,0 +1,11 @@
+C:\Users\stud7korp2\Desktop\Все работы, НЕ ВЫТАСКИВАТЬ НА РАБОЧИЙ СТОЛ\клаб\praktikatest\bin\Debug\net8.0\praktikatest.deps.json
+C:\Users\stud7korp2\Desktop\Все работы, НЕ ВЫТАСКИВАТЬ НА РАБОЧИЙ СТОЛ\клаб\praktikatest\bin\Debug\net8.0\praktikatest.dll
+C:\Users\stud7korp2\Desktop\Все работы, НЕ ВЫТАСКИВАТЬ НА РАБОЧИЙ СТОЛ\клаб\praktikatest\bin\Debug\net8.0\praktikatest.pdb
+C:\Users\stud7korp2\Desktop\Все работы, НЕ ВЫТАСКИВАТЬ НА РАБОЧИЙ СТОЛ\клаб\praktikatest\obj\Debug\net8.0\praktikatest.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\stud7korp2\Desktop\Все работы, НЕ ВЫТАСКИВАТЬ НА РАБОЧИЙ СТОЛ\клаб\praktikatest\obj\Debug\net8.0\praktikatest.AssemblyInfoInputs.cache
+C:\Users\stud7korp2\Desktop\Все работы, НЕ ВЫТАСКИВАТЬ НА РАБОЧИЙ СТОЛ\клаб\praktikatest\obj\Debug\net8.0\praktikatest.AssemblyInfo.cs
+C:\Users\stud7korp2\Desktop\Все работы, НЕ ВЫТАСКИВАТЬ НА РАБОЧИЙ СТОЛ\клаб\praktikatest\obj\Debug\net8.0\praktikatest.csproj.CoreCompileInputs.cache
+C:\Users\stud7korp2\Desktop\Все работы, НЕ ВЫТАСКИВАТЬ НА РАБОЧИЙ СТОЛ\клаб\praktikatest\obj\Debug\net8.0\praktikatest.dll
+C:\Users\stud7korp2\Desktop\Все работы, НЕ ВЫТАСКИВАТЬ НА РАБОЧИЙ СТОЛ\клаб\praktikatest\obj\Debug\net8.0\refint\praktikatest.dll
+C:\Users\stud7korp2\Desktop\Все работы, НЕ ВЫТАСКИВАТЬ НА РАБОЧИЙ СТОЛ\клаб\praktikatest\obj\Debug\net8.0\praktikatest.pdb
+C:\Users\stud7korp2\Desktop\Все работы, НЕ ВЫТАСКИВАТЬ НА РАБОЧИЙ СТОЛ\клаб\praktikatest\obj\Debug\net8.0\ref\praktikatest.dll
